@@ -57,9 +57,9 @@ class BaseDescription(object):
                 data[key] = []
                 for item in self.__dict__[key]:
                     if isinstance(item, BaseDescription):
-                        data[key].append(item.to_dict())
-                    else:
                         data[key].append(item)
+                    else:
+                        data[key].append(item.to_dict())
         return data
 
     def to_json(self):
