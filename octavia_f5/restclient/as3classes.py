@@ -62,10 +62,6 @@ class BaseDescription(object):
                         data[key].append(item)
         return data
 
-    def to_json(self):
-        return json.dumps(self.to_dict(), sort_keys=True,
-                          indent=4, separators=(',', ': '))
-
 
 class AS3(BaseDescription):
     ACTIONS = ['deploy', 'dry-run', 'patch', 'redeploy', 'retrieve', 'remove']
